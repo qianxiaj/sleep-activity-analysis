@@ -1,0 +1,260 @@
+{
+  "created": "2026-12-31",
+  "source_archive": "revision_code.zip",
+  "source_archive_sha256": "17058d7fb7cc5e84f0b75d8c39f35faac2eed1d25cb0364c543164b71a1df358",
+  "modified_source": "analysis/07_export_results.py: archive-packaging calls removed only",
+  "files": {
+    "analysis/02_extract_context.py": {
+      "source": "code/02_extract_context.py",
+      "sha256": "4a74cf9250a833c2b8a39b26d371178104acc4385e2eeb93c3d111c73a5202d2"
+    },
+    "analysis/03_models.py": {
+      "source": "code/03_models.py",
+      "sha256": "01e43bcd623f34dafa5d17f92b42277f362bec9a500e4d7d4ace01c336e6e470"
+    },
+    "analysis/04_selection.py": {
+      "source": "code/04_selection.py",
+      "sha256": "5dd4b1843970b687a2e252baf1cde736e3b1b07cd41ac614a3850ab0aa022942"
+    },
+    "analysis/06_validate_qr.py": {
+      "source": "code/06_validate_qr.py",
+      "sha256": "a9f4b62e6faf7f80e6e46751c5fe42cadf8f2aa27634db67eb5167b1ec4db1b9"
+    },
+    "analysis/07_export_results.py": {
+      "source": "code/07_export_results.py",
+      "sha256": "3d07b47589819f50e926af35f7261471d57be7afc223febc9243cd1724058b06"
+    },
+    "analysis/21_extract_fixed_clock.py": {
+      "source": "code/21_extract_fixed_clock.py",
+      "sha256": "ac7cc1c1e04022182fe4f70b579af6d9bd27ca6973d41769e328ac635f3e2549"
+    },
+    "analysis/22_fit_fixed_clock.py": {
+      "source": "code/22_fit_fixed_clock.py",
+      "sha256": "822f252991fa4ea1080e87bec3996b274932f0fb2b9f8fc289b4b182585862f0"
+    },
+    "analysis/23_export_fixed_clock.py": {
+      "source": "code/23_export_fixed_clock.py",
+      "sha256": "e2f7ab38b94c30fae97b8dcbe5c1b632efddac98610e87fe76b249e4ab03d530"
+    },
+    "analysis/fit_primary.py": {
+      "source": "code/fit_primary.py",
+      "sha256": "a2b5d7a7c665eb2306f97dad740f803b0913c7abc2e217dadd1cbd29ab6621ec"
+    },
+    "analysis/clock_noon.sql": {
+      "source": "code/clock_noon.sql",
+      "sha256": "3c2aa755c2ad28c915267008b5bd0cad720d4d7ccbdfb9e79f748162794b90bb"
+    },
+    "analysis/previous_day.sql": {
+      "source": "code/previous_day.sql",
+      "sha256": "64f7fa937258abe11ebf570776d3fbbab2f147e75686ee52e845f5985253ed27"
+    },
+    "analysis/requirements_workbench.txt": {
+      "source": "code/requirements_workbench.txt",
+      "sha256": "5f071479971390653b0340709be432321298d395a5ba979c5a2b12e2b97d1a65"
+    },
+    "preprocessing/01_schema_audit.py": {
+      "source": "code/original/01_schema_audit.py",
+      "sha256": "4ce4483d861ba62b1fda5dbba734f65d62ef827d7c976aaab158244cb7fe1412"
+    },
+    "preprocessing/06b_linked_cohort_agebounds.py": {
+      "source": "code/original/06b_linked_cohort_agebounds.py",
+      "sha256": "2b5c93d49b046b6bb05b172865b71759ce468b534b1212d06359bcec0fff0e9f"
+    },
+    "preprocessing/13_overlay_short_wakes.py": {
+      "source": "code/original/13_overlay_short_wakes.py",
+      "sha256": "d3726931863626ddb0b26b5d879c1a46e32c12b0c24c1bd375471958de23b6b0"
+    },
+    "preprocessing/14_reconstruct_overlay_pilot.R": {
+      "source": "code/original/14_reconstruct_overlay_pilot.R",
+      "sha256": "4531321d0d6b09c891631c1f223e84fe31d5125c65fd81f422c3facc8386b35b"
+    },
+    "preprocessing/16_full_cohort_cost_plan.py": {
+      "source": "code/original/16_full_cohort_cost_plan.py",
+      "sha256": "c54c32601c17425dcb36a170445721f257d3b26311e8cbe9dbdadfbf048225ad"
+    },
+    "preprocessing/18_extract_full_sleep.py": {
+      "source": "code/original/18_extract_full_sleep.py",
+      "sha256": "4e6b8a6e00481f69c150722d8275209be0ae8f3c161cf26c63e032e727c48d77"
+    },
+    "preprocessing/19_reconstruct_full_cohort.py": {
+      "source": "code/original/19_reconstruct_full_cohort.py",
+      "sha256": "333bc25d895eba3ec104c464b5f68586cc57b6a9372092dbd304a7288f6c40b5"
+    },
+    "preprocessing/20_prepare_full_activity.py": {
+      "source": "code/original/20_prepare_full_activity.py",
+      "sha256": "708042d74781989cb510b93b66eebe3fc4eedb2004c64df027729a14543c3163"
+    },
+    "preprocessing/21_extract_full_activity.py": {
+      "source": "code/original/21_extract_full_activity.py",
+      "sha256": "c74341427f63ab047ee58674bb38ad96d27409fabf1672ff4cb58f8b5c37e3a5"
+    },
+    "preprocessing/22_full_cohort_readiness.py": {
+      "source": "code/original/22_full_cohort_readiness.py",
+      "sha256": "15e3165d6fe029e6d4d9d7ca7a03398e47e31e6f4415b12be2d58872449bbfa1"
+    },
+    "preprocessing/26_covariate_concepts.py": {
+      "source": "code/original/26_covariate_concepts.py",
+      "sha256": "9d2bf2836e474e829a35027541d1eee73708194193f04e0050e8d9bf4a2a8cad"
+    },
+    "preprocessing/27_extract_baseline_covariates.py": {
+      "source": "code/original/27_extract_baseline_covariates.py",
+      "sha256": "e6be0caf334f5ef4465751f91f5371b2ba78edcde83dd0aa38d8f5321d39b1ab"
+    },
+    "preprocessing/28_derive_baseline_covariates.py": {
+      "source": "code/original/28_derive_baseline_covariates.py",
+      "sha256": "150d9588604f2560e020c1e1ececd904067836ed171c2ae95bf448a2f8cd7dc0"
+    },
+    "preprocessing/30_check_model_design.py": {
+      "source": "code/original/30_check_model_design.py",
+      "sha256": "566fdf06d2914094621a5d6518249c92d090925ed4de4b8714412b0b02497706"
+    },
+    "preprocessing/33_latest_valid_baseline.py": {
+      "source": "code/original/33_latest_valid_baseline.py",
+      "sha256": "0af338709ad6f8103f36f74750419f4cee3d7e1aab4d87dc5518eecff5f36dad"
+    },
+    "preprocessing/34_device_and_covariate_audit.py": {
+      "source": "code/original/34_device_and_covariate_audit.py",
+      "sha256": "b9d2c85b4c700ffa7a5d1f56026833dc4d433c0f43cf21e9a092dbfdf9e2e3ab"
+    },
+    "preprocessing/35_enrich_quality_flags.py": {
+      "source": "code/original/35_enrich_quality_flags.py",
+      "sha256": "03eb6f7d2c587ec07255d3fe0315a6e46e2999ef11153852375cb01264fc35f3"
+    },
+    "preprocessing/46_flag_subsequent_sleep.py": {
+      "source": "code/original/46_flag_subsequent_sleep.py",
+      "sha256": "4127475106e3b18ca2f5aacb2328da3f1c5ebda402050cc30321e769d32ce162"
+    },
+    "preprocessing/49_prepare_model_populations.py": {
+      "source": "code/original/49_prepare_model_populations.py",
+      "sha256": "211136192482069f31ed6d3eddb95feb523416224a113dacbacffeb443f5ec20"
+    },
+    "preprocessing/50_review_expanded_design.py": {
+      "source": "code/original/50_review_expanded_design.py",
+      "sha256": "65c7d052f5817abcc0ed753f6a684e7b8bec9cef1c083843cb8e5c82c9147e29"
+    },
+    "preprocessing/112_activity_timing_dryrun.py": {
+      "source": "code/original/112_activity_timing_dryrun.py",
+      "sha256": "dcf495a3b55ca347bc4f61d88dc25e2e9ce8562a5a1f2a97c3629950a7e62709"
+    },
+    "preprocessing/114_extract_timing_blocks.py": {
+      "source": "code/original/114_extract_timing_blocks.py",
+      "sha256": "4f1339fdc0a7fc06f52da303bd28805bfd50462a534b691424ea2c51191be7aa"
+    },
+    "preprocessing/115_prepare_timing.py": {
+      "source": "code/original/115_prepare_timing.py",
+      "sha256": "c9274a7d82817fb62bb75b3b5ce76628e89088b3aef3483aafa7630399c11660"
+    },
+    "preprocessing/121_fit_timing_final.py": {
+      "source": "code/original/121_fit_timing_final.py",
+      "sha256": "9985c4dde42eed63ef2fb334291bb61cedd30a639f69ed5814a13d1d68f310a6"
+    },
+    "analysis/config/FROZEN_PREPARED_SPLINE_KNOTS.json": {
+      "source": "code/config/FROZEN_PREPARED_SPLINE_KNOTS.json",
+      "sha256": "4d7e49fe4c05109d88d9d3d844c6685f0778d3cdd13b87a02bd30fe6cc6b6f9e"
+    },
+    "analysis/config/PREPARED_MODIFIER_SCALING.json": {
+      "source": "code/config/PREPARED_MODIFIER_SCALING.json",
+      "sha256": "2cba111b4bf81d0542e83b6ef45ae8f7ee8d873223776e42fa0c948c42b9b927"
+    },
+    "analysis/config/wake_knots.json": {
+      "source": "code/config/wake_knots.json",
+      "sha256": "2470cd30795c92a54803806d09a1a1f6ca2f24408a7f1b82785bbc6ffae5ceab"
+    },
+    "vendor/typical.sleep/R/add_long_wake_vars.R": {
+      "source": "vendor/typical.sleep/R/add_long_wake_vars.R",
+      "sha256": "414e1a03186a31dcc10430e137f187a399e1a6079d0591136dc2abb96c025a76"
+    },
+    "vendor/typical.sleep/R/add_wake_vars.R": {
+      "source": "vendor/typical.sleep/R/add_wake_vars.R",
+      "sha256": "f268faaf32cfd0f133195d64a0bd9c233cf27201d56059af19f56f7e3fea9855"
+    },
+    "vendor/typical.sleep/R/center.R": {
+      "source": "vendor/typical.sleep/R/center.R",
+      "sha256": "42ce6d1845e0a359e2680a538e0e4fb013cb49c8bdbd8e76cf334cad3494604a"
+    },
+    "vendor/typical.sleep/R/constants.R": {
+      "source": "vendor/typical.sleep/R/constants.R",
+      "sha256": "e502e58a9a3ac8f6484dcf2ba2b8f40a364fad914275a6c7dac27ee6f01d57d3"
+    },
+    "vendor/typical.sleep/R/example_dataset.R": {
+      "source": "vendor/typical.sleep/R/example_dataset.R",
+      "sha256": "21904fdf0da003e3cc73e3ed2c3a5065659cdf442d456cbf33b3a875829ff170"
+    },
+    "vendor/typical.sleep/R/filter_overlaps.R": {
+      "source": "vendor/typical.sleep/R/filter_overlaps.R",
+      "sha256": "3bdb060013dc3e126ecd76df2905b8d462654b3e6fc7b1cbaf407f02281bebd3"
+    },
+    "vendor/typical.sleep/R/filter_relevant_sleep.R": {
+      "source": "vendor/typical.sleep/R/filter_relevant_sleep.R",
+      "sha256": "0e96fc84b0a6f583097b5afc57f89b15d8267935fbf0e05b6dffe8ddde798c45"
+    },
+    "vendor/typical.sleep/R/filter_tsp.R": {
+      "source": "vendor/typical.sleep/R/filter_tsp.R",
+      "sha256": "f2f634c6043c064154dfa218173503683a9ae6d66f19ed78a3f31c81aebf003c"
+    },
+    "vendor/typical.sleep/R/get_metrics.R": {
+      "source": "vendor/typical.sleep/R/get_metrics.R",
+      "sha256": "781afe4d38fcd233ed334f5e3c710a712cab2fe52f86ec872646be1d1a21a66e"
+    },
+    "vendor/typical.sleep/R/get_naps_main.R": {
+      "source": "vendor/typical.sleep/R/get_naps_main.R",
+      "sha256": "e5e35b40946400453a414e31ab02363487fb9c83749c4c7c7f9cfc1de85be31e"
+    },
+    "vendor/typical.sleep/R/get_naps_tsp.R": {
+      "source": "vendor/typical.sleep/R/get_naps_tsp.R",
+      "sha256": "529cc05095bf6c2f2a33d72a63d2cf51535293de8d2fe909a2e03a7e19f13626"
+    },
+    "vendor/typical.sleep/R/get_tst_24hr.R": {
+      "source": "vendor/typical.sleep/R/get_tst_24hr.R",
+      "sha256": "41f538acc369b13b5211dd36d7d1c253813f0f9e178cf28f9d9add325e09a9de"
+    },
+    "vendor/typical.sleep/R/insert_wake_levels.R": {
+      "source": "vendor/typical.sleep/R/insert_wake_levels.R",
+      "sha256": "99f2689e551030dc60039c3747d4e1ac81a022ac75563b8f4c3612aa7444a271"
+    },
+    "vendor/typical.sleep/R/interface_as_sleep_logs.R": {
+      "source": "vendor/typical.sleep/R/interface_as_sleep_logs.R",
+      "sha256": "085256fc71130bc077be245f5f27c9d68576f9e0c41b366bab417d3615a5ef9f"
+    },
+    "vendor/typical.sleep/R/interface_as_typical_sleep.R": {
+      "source": "vendor/typical.sleep/R/interface_as_typical_sleep.R",
+      "sha256": "4bbc01caf583e848831c383566d397c042c9728133a8ae16b8b5a814b325dfb2"
+    },
+    "vendor/typical.sleep/R/interface_get_algorithm_data.R": {
+      "source": "vendor/typical.sleep/R/interface_get_algorithm_data.R",
+      "sha256": "62b9df66164ebdcf96a5e72e91f91e8465b2c35834e2aa31066949cc00ce33cb"
+    },
+    "vendor/typical.sleep/R/interface_get_nap_metrics.R": {
+      "source": "vendor/typical.sleep/R/interface_get_nap_metrics.R",
+      "sha256": "21d1f694abf78cf9bbaa7a7c04477833a483ac25f12211f0561342d4fac52ee2"
+    },
+    "vendor/typical.sleep/R/interface_get_sleep_metrics.R": {
+      "source": "vendor/typical.sleep/R/interface_get_sleep_metrics.R",
+      "sha256": "36448e84dbeb743449050decbdcf67f35c1ecb1d75a8b53658bc0fdc608613f7"
+    },
+    "vendor/typical.sleep/R/parse_fitbit_json.R": {
+      "source": "vendor/typical.sleep/R/parse_fitbit_json.R",
+      "sha256": "f2b5a3ac377a1b9cf9788ae444e3eded836635d1c709807b8a0663a6cad35c05"
+    },
+    "vendor/typical.sleep/R/time_to_minute.R": {
+      "source": "vendor/typical.sleep/R/time_to_minute.R",
+      "sha256": "f2d566f1d9a417af41de73b8b7050a524087b3ef656ab6ac13ff15e9df9f23bd"
+    },
+    "vendor/typical.sleep/R/uncenter.R": {
+      "source": "vendor/typical.sleep/R/uncenter.R",
+      "sha256": "0f5328533743f173c0b680f2a72455bfdf827736d95bb544ca3f9ef4cd3ce9b5"
+    },
+    "vendor/typical.sleep/README.md": {
+      "source": "vendor/typical.sleep/README.md",
+      "sha256": "a5594f9a516559dd3876ae588a26ba67a90859d0036b211193edcd64fe859c94"
+    },
+    "reference_results/aggregate_results.json": {
+      "source": "aggregate_results.json",
+      "sha256": "45d07d8b90c93741f82f543a3078f61bd5c351f48f0b89fe620b3cdcd8c27d75"
+    },
+    "reference_results/fixed_clock_aggregate_results.json": {
+      "source": "fixed_clock_aggregate_results.json",
+      "sha256": "8be8705f16198bec31c65c10e67662d58505656c81cd2367475d493d0db02e28"
+    }
+  }
+}
